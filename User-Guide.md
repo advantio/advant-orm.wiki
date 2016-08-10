@@ -114,3 +114,5 @@ dao.update(entity);
 dao.delete(entity);
 
 ~~~~
+
+[Getting started](https://github.com/advantio/advant-orm/wiki/Getting-Started) explains how this all works
