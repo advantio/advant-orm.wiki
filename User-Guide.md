@@ -6,10 +6,10 @@ There isn't any easy solution developed until now that permit to create Data Acc
 
 ## Best Features
 Advant ORM permit to create **Entity** and **DAO** class to query your database by using main SQL commands provided by the following methods:
-- `find(Conditions conditions)`
-- `insert(MyEntity entity)`
-- `update(MyEntity entity)`
-- `delete(MyEntity entity)`
+- `find()`
+- `insert()`
+- `update()`
+- `delete()`
 
 Don't care about SQL code or learning derivated languages.  
 No need to detach session or manipulate framework status during your database transactions.  
@@ -24,9 +24,6 @@ Use `@Column` to identify column name of the table.
 @Table(name = "product")
 public class ProductTable extends AbstractTable {
 
-    @Column(name = "active")
-    private boolean active;
-
     @Column(name = "name")
     private String name;
 
@@ -36,37 +33,17 @@ public class ProductTable extends AbstractTable {
     @Column(name = "create_date")
     private Date createDate;
 
-    public boolean isActive() {
-        return active;
-    }
+    public String getName() { return name; }
 
-    public void setActive(boolean active) {
-        this.active= active;
-    }
+    public void setName(String name) { this.name = name; }
 
-    public String getName() {
-        return name;
-    }
+    public Long getBrandId() { return brandId; }
 
-    public void setName(String name) {
-        this.name = name;
-    }
+    public void setBrandId(Long brandId) { this.brandId = brandId; }
 
-    public Long getBrandId() {
-        return brandId;
-    }
+    public Date getCreateDate() { return createDate; }
 
-    public void setBrandId(Long brandId) {
-        this.brandId = brandId;
-    }
-
-    public Date getCreateDate() {
-        return createDate;
-    }
-
-    public void setCreateDate(Date createDate) {
-        this.createDate = createDate;
-    }
+    public void setCreateDate(Date createDate) { this.createDate = createDate; }
 }
 
 @Table(name = "brand")
@@ -75,13 +52,9 @@ public class BrandTable extends AbstractTable {
     @Column(name = "name")
     private String name;
 
-    public String getName() {
-        return name;
-    }
+    public String getName() { return name; }
 
-    public void setName(String name) {
-        this.name = name;
-    }
+    public void setName(String name) { this.name = name; }
 }
 ~~~~
 
@@ -95,13 +68,9 @@ public class ProductEntity extends ProductTable implements Entity {
     @Relation(from = "brandId" , to = "id")
     private BrandEntity brand;
 
-    public BrandEntity getBrand() {
-        return brand;
-    }
+    public BrandEntity getBrand() { return brand; }
 
-    public void setBrand(BrandEntity brand) {
-        this.brand = brand;
-    }
+    public void setBrand(BrandEntity brand) { this.brand = brand; }
 
 }
 ~~~~
