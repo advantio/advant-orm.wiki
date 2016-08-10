@@ -1,1 +1,1 @@
-_How to start to use Advant ORM following a complete example downloadble from_
+_How to start to use Advant ORM following a complete example downloadble from [Examples Branch](https://github.com/advantio/advant-orm/tree/examples)_
