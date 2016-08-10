@@ -122,7 +122,7 @@ public class ProductDAOImpl extends AbstractDAO<ProductEntity> implements Produc
 
 ~~~~
 // Get connection
-DBConnection conn = DB.newInstance(params, entities).getConnection();
+DBConnection conn = DB.getInstance().getConnection();
 ProductDAO<PersonEntity> dao = new ProductDAOImpl(conn);
 
 //Create your entity and set values
