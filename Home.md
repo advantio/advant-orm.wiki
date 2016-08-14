@@ -1,6 +1,6 @@
-_Here you can found all that you need to create Model Layer for your Application, a quick and easy solution but powerful._
+_Here you can found all that you need to create your Data access Layer for your Application so quick and easy but with powerful results._
 
-## Why develop a new ORM?
+## Why do I need a new ORM?
 
 There isn't any easy solution developed until now that permit to create Data Access Object (DAO) so quickly and without having a degree!
 
@@ -87,12 +87,27 @@ public class ProductDAOImpl extends AbstractDAO<ProductEntity> implements Produc
 }
 ~~~~
 
+### Configure Properties
+Configure connection parameters for Mysql and options for Advant ORM
+
+_File: **advantorm.properties**_
+~~~~
+db.type=mysql
+db.host=localhost
+db.port=3306
+db.database=advantorm
+db.user=root
+db.password=
+entity.1=com.example.BrandEntity
+entity.2=com.example.ProductEntity
+~~~~
+
 ### Use DAO in your Service Layer
 
 ~~~~
 // Get connection
-DBConnection conn = DB.getInstance().getConnection();
-ProductDAO<PersonEntity> dao = new ProductDAOImpl(conn);
+DBConnection conn = DBFactory.getInstance().getConnection();
+ProductDAO<ProductEntity> dao = new ProductDAOImpl(conn);
 
 //Create your entity and set values
 ProductEntity entity = new ProductEntity();
