@@ -4,7 +4,6 @@
  * [Entity Relationship](https://github.com/advantio/advant-orm/wiki/Entity-Relationship)
  * [Create DAO](https://github.com/advantio/advant-orm/wiki/Create-DAO)
  * [Generic DAO](https://github.com/advantio/advant-orm/wiki/Generic-DAO)
- * [Generic DAO](https://github.com/advantio/advant-orm/wiki/Generic-DAO)
  * [Connect to Database](https://github.com/advantio/advant-orm/wiki/Connect-to-Database)
  * [More than one Database](https://github.com/advantio/advant-orm/wiki/More-than-one-Database)
  * [Transaction](https://github.com/advantio/advant-orm/wiki/Transaction)
