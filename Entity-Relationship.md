@@ -1,1 +1,1 @@
-Entity Relationship
+@Relation
