@@ -1,0 +1,1 @@
+Convert Table to Class
