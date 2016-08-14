@@ -1,6 +1,6 @@
 * [User Guide](https://github.com/advantio/advant-orm/wiki)
  * [Getting Started](https://github.com/advantio/advant-orm/wiki/Getting-Started)
- * [Convert Table to Class](https://github.com/advantio/advant-orm/wiki/Convert-Table-to-Class)
+ * [From Table to Class](https://github.com/advantio/advant-orm/wiki/From-Table-to-Class)
  * [Entity Relationship](https://github.com/advantio/advant-orm/wiki/Entity-Relationship)
  * [Create DAO](https://github.com/advantio/advant-orm/wiki/Create-DAO)
  * [Generic DAO](https://github.com/advantio/advant-orm/wiki/Generic-DAO)
