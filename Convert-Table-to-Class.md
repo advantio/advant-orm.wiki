@@ -1,1 +1,2 @@
-Convert Table to Class
+@Column
+@Table
